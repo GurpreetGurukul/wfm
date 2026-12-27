@@ -4,203 +4,181 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gurpreet WFM Workshop</title>
+    <title>Course | WFM Gurukul</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
     <style>
         * {
-            margin: 0;
-            padding: 0;
             box-sizing: border-box;
             font-family: 'Poppins', sans-serif;
         }
 
         body {
-            background: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.95)),
-                url('https://images.unsplash.com/photo-1551288049-bebda4e38f71');
-            background-size: cover;
-            background-position: center;
+            margin: 0;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #020617, #0f172a);
             color: white;
         }
 
-        .container {
-            max-width: 1000px;
-            margin: 40px auto;
-            background: rgba(255, 255, 255, 0.05);
-            padding: 40px;
-            border-radius: 20px;
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background: rgba(15, 23, 42, 0.9);
             backdrop-filter: blur(10px);
         }
 
-        .badge {
-            display: inline-block;
-            background: #f97316;
-            padding: 8px 18px;
-            border-radius: 20px;
-            margin-bottom: 20px;
-            font-size: 14px;
-        }
-
-        h1 {
-            font-size: 40px;
-            margin-bottom: 10px;
-        }
-
-        h2 {
-            font-weight: 400;
-            color: #cbd5f5;
-            margin-bottom: 15px;
-        }
-
-        .hero-img {
-            width: 100%;
-            border-radius: 16px;
-            margin-bottom: 25px;
-        }
-
-        .details {
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            margin: 20px 0;
-        }
-
-        .card {
-            background: rgba(255, 255, 255, 0.08);
-            padding: 20px;
-            border-radius: 12px;
-            margin: 10px;
-            flex: 1;
-            min-width: 200px;
-            text-align: center;
-        }
-
-        .topics {
-            margin-top: 30px;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 10px;
-        }
-
-        .topic {
-            background: rgba(255, 255, 255, 0.06);
-            padding: 10px;
-            border-radius: 8px;
-        }
-
-        .cta {
-            margin-top: 40px;
-            text-align: center;
-        }
-
-        .btn {
-            padding: 16px 32px;
-            font-size: 20px;
-            background: linear-gradient(135deg, #f97316, #fb923c);
-            border: none;
-            border-radius: 12px;
+        .nav-logo {
             color: white;
-            cursor: pointer;
-            transition: 0.3s;
-            margin: 10px;
+            font-size: 20px;
+            font-weight: 600;
         }
 
-        .btn:hover {
-            transform: scale(1.08);
-            box-shadow: 0 10px 25px rgba(249, 115, 22, 0.5);
-        }
-
-        .payment {
-            margin-top: 40px;
-            text-align: center;
-        }
-
-        .payment img {
-            width: 250px;
-            border-radius: 12px;
-            margin-top: 10px;
-        }
-
-        .footer {
-            margin-top: 30px;
-            font-size: 14px;
-            color: #94a3b8;
-            text-align: center;
-        }
-
+        .nav-links a,
         .footer a {
             color: #f97316;
             text-decoration: none;
         }
 
-        @media(max-width:700px) {
-            .topics {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
-    <style>
-        .navbar {
-            width: 100%;
-            padding: 15px 40px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            background: rgba(15, 23, 42, 0.8);
-            backdrop-filter: blur(10px);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 40px;
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
         }
 
-        .nav-logo {
-            font-size: 20px;
-            font-weight: 600;
-            color: white;
+        .badge {
+            display: inline-block;
+            margin-bottom: 20px;
+            padding: 8px 18px;
+            border-radius: 20px;
+            background: #f97316;
         }
 
-        .nav-links a {
+        h1 {
+            margin-bottom: 10px;
+            font-size: 40px;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            color: #cbd5f5;
+            font-weight: 400;
+        }
+
+        .course-price {
             color: #f97316;
-            text-decoration: none;
-            margin-left: 20px;
-            font-weight: 500;
-            transition: 0.3s;
         }
 
-        .nav-links a:hover {
-            color: #fb923c;
+        .hero-img {
+            display: block;
+            width: 100%;
+            max-height: 460px;
+            margin: 25px 0;
+            border-radius: 16px;
+            object-fit: cover;
         }
 
-        @media(max-width:700px) {
-            .navbar {
-                padding: 12px 20px;
-            }
+        .details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin: 20px 0;
         }
-    </style>
-    <style>
-        .topics-new {
-            margin-top: 30px;
-            background: rgba(255, 255, 255, 0.06);
+
+        .detail-card {
+            flex: 1;
+            min-width: 200px;
+            margin: 10px;
             padding: 20px;
             border-radius: 12px;
+            background: rgba(255, 255, 255, 0.08);
+            text-align: center;
+        }
+
+        .topics-new,
+        .payment {
+            margin-top: 30px;
+            padding: 20px;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.06);
         }
 
         .topics-new ol {
-            padding-left: 20px;
+            padding-left: 25px;
         }
 
         .topics-new li {
             margin-bottom: 10px;
-            line-height: 1.6;
-            background: rgba(255, 255, 255, 0.05);
             padding: 10px 12px;
             border-radius: 8px;
-            transition: 0.3s;
+            background: rgba(255, 255, 255, 0.05);
+            line-height: 1.6;
         }
 
-        .topics-new li:hover {
-            background: rgba(249, 115, 22, 0.15);
-            transform: translateX(5px);
+        .cta {
+            margin-top: 35px;
+            text-align: center;
+        }
+
+        .btn {
+            display: inline-block;
+            margin: 10px;
+            padding: 16px 32px;
+            border: 0;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #f97316, #fb923c);
+            color: white;
+            font-size: 20px;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .payment {
+            text-align: center;
+        }
+
+        .payment-image {
+            display: block;
+            width: min(250px, 100%);
+            margin: 16px auto 0;
+            border-radius: 12px;
+        }
+
+        .footer {
+            margin-top: 30px;
+            color: #94a3b8;
+            text-align: center;
+        }
+
+        .footer p {
+            margin: 8px 0;
+        }
+
+        .course-status {
+            padding: 24px;
+            color: #cbd5f5;
+            text-align: center;
+        }
+
+        @media (max-width: 700px) {
+            .navbar {
+                padding: 12px 20px;
+            }
+
+            .container {
+                margin: 20px 12px;
+                padding: 24px 18px;
+            }
+
+            h1 {
+                font-size: 30px;
+            }
         }
     </style>
 </head>
@@ -208,83 +186,12 @@
 <body>
     <div class="navbar">
         <div class="nav-logo">WFM Gurukul</div>
-        <div class="nav-links">
-            <a href="index.html">🏠 Home</a>
-        </div>
+        <div class="nav-links"><a href="index.html">🏠 Home</a></div>
     </div>
-
-    <div class="container">
-
-        <div class="badge">🔥 Limited Seats • Premium Batch</div>
-
-        <h1>📊 WFM Forecasting, Scheduling & Capacity Planning</h1>
-        <h2>2 Months Program • 8 Live Sessions</h2>
-        <h2>Pay only ₹2999/-</h2>
-
-        <img class="hero-img" src="./bg.png" alt="analytics">
-
-        <div class="details">
-            <div class="card">📅 Duration: 2 Months</div>
-            <div class="card">🎓 Total Classes: 8 Sessions</div>
-            <div class="card">💻 Virtual</div>
-        </div>
-        <div class="details">
-            <div class="card">👥 Max 10 Candidates</div>
-            <div class="card">🎯 Hands-on Practical Learning</div>
-            <div class="card">📈 Real-Time Scenarios</div>
-        </div>
-        <div class="topics-new">
-            <h3 style="margin-bottom:15px;">📚 Course Topics</h3>
-            <ol>
-                <li>Introduction to Workforce Management (WFM)</li>
-                <li>Basics of Demand Forecasting</li>
-                <li>Forecasting Methods (Moving Average, Trends)</li>
-                <li>Forecast Accuracy & Error Measurement (MAPE, MAD)</li>
-                <li>Workload Calculation (Volume × AHT)</li>
-                <li>Capacity Planning & FTE Calculation</li>
-                <li>Erlang C Fundamentals</li>
-                <li>Scheduling Techniques & Shift Planning</li>
-                <li>Shrinkage, Occupancy & Utilization</li>
-                <li>Real-Time Management & Intraday Adjustments</li>
-            </ol>
-        </div>
-
-        <div class="cta">
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSd024SPbOJl0FcTOyjuLDXOE3iLA30vfKKzbPKxQbU21Hbjqg/viewform?usp=dialog"
-                target="_blank">
-                <button class="btn">🚀 Enroll Now</button>
-            </a>
-        </div>
-        <div class="payment desktop-only">
-            <h3>💰 Fees Structure</h3>
-            <p>✔ One-time Payment: ₹2999</p>
-            <p>✔ Installment Option: ₹1599 + ₹1599</p>
-
-            <br>
-
-            <h3>🔒 Seat Reservation</h3>
-            <p>✔ ₹499 Booking Amount (Non-refundable)</p>
-            <p>✔ Adjusted in Total Course Fee</p>
-
-            <br>
-
-            <h3>💳 Scan QR to Pay</h3>
-            <p>Secure your seat by paying ₹499</p>
-            <img src="./qrcode.jpeg" alt="QR Code">
-        </div>
-
-
-
-        <div class="footer">
-            <p>After payment verification, course details will be shared within 12 hours.</p>
-            <p>📌 Limited seats available. Secure your spot early!</p>
-            <br>
-            <p>📧 Email: <a href="mailto:wfmgurukul@gmail.com">wfmgurukul@gmail.com</a></p>
-            <p>📞 Phone: <a href="tel:9599141205">9599141205</a></p>
-        </div>
-
-    </div>
-
+    <p id="course-status" class="course-status" role="status" aria-live="polite">Loading course...</p>
+    <main id="course-detail" class="container" hidden></main>
+    <script src="courses-config.js"></script>
+    <script src="courses.js"></script>
 </body>
 
 </html>

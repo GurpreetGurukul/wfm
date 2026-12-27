@@ -85,6 +85,12 @@
       margin: 50px 20px
     }
 
+    .course-status {
+      margin: 24px 20px 0;
+      color: #cbd5f5;
+      text-align: center;
+    }
+
     .card {
       background: rgba(255, 255, 255, 0.05);
       padding: 30px;
@@ -103,6 +109,14 @@
 
     .card h2 {
       margin-bottom: 10px;
+    }
+
+    .card-image {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 18px;
     }
 
     .card p {
@@ -211,36 +225,13 @@
     <!-- <a href="course.html"><button class="btn">🎓 Explore Full Course</button></a> -->
   </section>
 
-  <div class="cards">
-
-    <div class="card">
-      <div class="highlight">Starter</div>
-      <h2>🚀 2-Hour Workshop</h2>
-      <p>Quick practical learning session for beginners</p>
-      <div class="price">₹299</div>
-      <a href="workshop.html"><button class="btn">Explore</button></a>
-    </div>
-
-    <div class="card">
-      <div class="highlight">Popular</div>
-      <h2>🎓 Full Course</h2>
-      <p>2 Month in-depth training with hands-on practice</p>
-      <div class="price">₹2999</div>
-      <a href="course.html"><button class="btn">Explore</button></a>
-    </div>
-
-    <div class="card">
-      <div class="highlight">Popular</div>
-      <h2>🎓 Basic + Advanced Excel Full Course</h2>
-      <p> 45 days in-depth excel practical training</p>
-      <div class="price">₹2499</div>
-      <a href="courseExcel.html"><button class="btn">Explore</button></a>
-    </div>
-
-  </div>
+  <p id="course-status" class="course-status" role="status" aria-live="polite">Loading courses...</p>
+  <div class="cards" id="course-list"></div>
 
   <div class="footer">© 2026 WFM Gurukul • Learn • Grow • Succeed</div>
 
+  <script src="courses-config.js"></script>
+  <script src="courses.js"></script>
 </body>
 
 </html>
